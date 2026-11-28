@@ -1,6 +1,6 @@
 # Repositorios OCA
 
-Superproyecto que agrupa **170 repositorios** de la [OCA (Odoo Community Association)](https://github.com/OCA) como **git submodules**, todos anclados a la rama **`19.0`**.
+Superproyecto que agrupa **170 repositorios** de la [OCA (Odoo Community Association)](https://github.com/OCA) como **git submodules**, todos anclados a la rama **`20.0`**.
 
 ## Cómo usar este repositorio
 
