@@ -7,7 +7,7 @@ Superproyecto que agrupa **170 repositorios** de la [OCA (Odoo Community Associa
 Clonar incluyendo todos los submódulos:
 
 ```bash
-git clone --recurse-submodules git@github.com:RodrigoBM/repositorios-oca.git
+git clone --recurse-submodules git@github.com:HoneyQueenDev/repositorios-oca.git
 ```
 
 Si ya lo clonaste sin submódulos:
